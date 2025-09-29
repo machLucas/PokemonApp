@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>PokéAPI</h1>
+    </header>
+
+    <main id="mainLayout">
+      <div id="contenidoCentral">
+
+        <div id="buscador">
+          <input
+            type="text"
+            id="inputBuscar"
+            placeholder="Buscar Pokémon por nombre"
+          />
+          <button id="btnBuscar">Buscar</button>
+        </div>
+
+        <div id="fichaPokemon">
+          <div class="card">
+              <div class="contenido">
+                <h2>Busca un Pokémon</h2>
+                <p>Usa el buscador o seleccionalo para ver la información de un Pokémon.</p>
+              </div>
+          </div>
+        </div>
+
+        <div id="paginacionArriba" class="paginacion"></div>
+
+        <div id="listadoPokemon"></div>
+
+        <div id="paginacionAbajo" class="paginacion"></div>
+      </div>
+
+      <aside id="lateralDerecho">
+        <div id="ultimasBusquedas">
+          <h3>Últimas búsquedas</h3>
+          <ul id="listaBusquedas"></ul>
+        </div>
+        <div id="favoritos">
+          <h3>Favoritos</h3>
+          <ul id="listaFavoritos"></ul>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
